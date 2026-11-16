@@ -36,7 +36,7 @@ function Cabecalho() {
   return <header className="header">
     <a href="#inicio" className="logo-dem" aria-label="D&M Construtora - início">
       <img src="/dem-logo.png" alt="Símbolo da D&M Construtora"/>
-      <span>D&M<small>CONSTRUÇÕES</small></span>
+      <span>D&M<small>CONSTRUTORA</small></span>
     </a>
     <button className="menu-toggle" onClick={() => setAberto(!aberto)} aria-label="Abrir menu">{aberto ? <X/> : <Menu/>}</button>
     <nav className={aberto ? 'nav nav-open' : 'nav'}>
