@@ -74,13 +74,13 @@ function Inicio() {
     <div className="hero-content"><Selo claro>Engenharia · Construção · Realização</Selo>
       <h1>Construindo hoje.<br/><em>Transformando o amanhã.</em></h1>
       <p>Planejamento, compromisso e qualidade em cada etapa. Construímos espaços que valorizam histórias e criam novas possibilidades.</p>
-      <Botao>Conheça a D&M</Botao>
+      <Botao>Conheça a nossa empresa</Botao>
     </div>
     <div className="hero-stats">
       <div><strong><Contador valor={2800}/></strong><small>Etapas e entregas realizadas</small></div>
       <div><strong><Contador valor={260}/></strong><small>Projetos acompanhados</small></div>
     </div>
-    <div className="hero-scroll">DESCUBRA A D&M <span/></div>
+    <div className="hero-scroll">DESCUBRA MAIS <span/></div>
   </section>;
 }
 
@@ -92,10 +92,10 @@ function FaixaEspecialidades() {
 function Empresa() {
   return <section className="intro section" id="empresa">
     <div className="intro-grid wrap">
-      <div className="intro-photo"><img src={fotos.casa} alt="Projeto residencial contemporâneo"/><span className="photo-tag">D&M CONSTRUTORA · COMPROMISSO EM CADA DETALHE</span></div>
+      <div className="intro-photo"><img src={fotos.casa} alt="Projeto residencial contemporâneo"/><span className="photo-tag">EDER FARUTHE · COMPROMISSO EM CADA DETALHE</span></div>
       <div className="intro-copy"><Selo>Quem somos</Selo><h2>Estrutura, confiança<br/>e qualidade para<br/><em>construir grandes histórias.</em></h2>
-        <p>A D&M Construtora trabalha para transformar projetos em realidade, unindo planejamento, responsabilidade técnica e atenção aos detalhes em cada fase da obra.</p>
-        <div className="signature"><span>D</span><div><b>D&M Construtora</b><small>Compromisso que se constrói</small></div></div>
+        <p>Nossa Construtora trabalha para transformar projetos em realidade, unindo planejamento, responsabilidade técnica e atenção aos detalhes em cada fase da obra.</p>
+        <div className="signature"><span>D</span><div><b>Eder Faruthe Construtora</b><small>Compromisso que se constrói</small></div></div>
         <Botao>Saiba mais</Botao>
       </div>
       <div className="intro-small"><img src={fotos.projeto} alt="Detalhe de projeto arquitetônico"/><span>Projetos com propósito</span></div>
@@ -129,7 +129,7 @@ function Servicos() {
 function ProjetoDestaque() {
   return <section className="feature-banner" id="projetos" style={{backgroundImage:`linear-gradient(90deg,rgba(6,12,9,.12),rgba(6,12,9,.58)),url(${fotos.destaque})`}}>
     <div className="feature-text"><Selo claro>Projetos em destaque</Selo><h2>Espaços que<br/><em>inspiram o futuro.</em></h2><Botao claro>Ver projetos</Botao></div>
-    <div className="feature-caption">D&M CONSTRUTORA <span>—</span> QUALIDADE EM CADA OBRA</div>
+    <div className="feature-caption">Eder Faruthe <span>—</span> QUALIDADE EM CADA OBRA</div>
   </section>;
 }
 
@@ -140,14 +140,14 @@ function Diferenciais() {
     ['03','Transparência na relação','Comunicação clara e parceria durante todo o desenvolvimento do projeto.']
   ];
   return <section className="difference section"><div className="wrap">
-    <div className="center-heading"><Selo>Nosso compromisso</Selo><h2>O que faz a D&M<br/><em>ser diferente.</em></h2></div>
+    <div className="center-heading"><Selo>Nosso compromisso</Selo><h2>O que faz a nossa empresa?<br/><em>ser diferente.</em></h2></div>
     <div className="difference-grid">{items.map((x,i)=><article className="difference-card" key={x[0]}><div className="diff-photo" style={{backgroundImage:`url(${[fotos.casa,fotos.projeto,fotos.destaque][i]})`}}/><div className="diff-body"><span>{x[0]}</span><div><h3>{x[1]}</h3><p>{x[2]}</p></div><ShieldCheck size={17}/></div></article>)}</div>
   </div></section>;
 }
 
 function Depoimentos() {
   return <section className="testimonials" style={{backgroundImage:`linear-gradient(90deg,rgba(9,17,13,.82),rgba(9,17,13,.40)),url(${fotos.cidade})`}}>
-    <div className="wrap testimonial-inner"><div className="testimonial-title"><Selo claro>Relacionamentos que constroem</Selo><h2>Parcerias fortes.<br/><em>Resultados sólidos.</em></h2><div className="rating"><strong>D&M</strong><span>COMPROMISSO<small>Presença em cada etapa</small></span></div></div>
+    <div className="wrap testimonial-inner"><div className="testimonial-title"><Selo claro>Relacionamentos que constroem</Selo><h2>Parcerias fortes.<br/><em>Resultados sólidos.</em></h2><div className="rating"><strong>Eder Faruthe</strong><span>COMPROMISSO<small>Presença em cada etapa</small></span></div></div>
       <div className="quote-card"><Quote className="quote-mark"/><p>Uma obra bem conduzida começa com planejamento, diálogo e responsabilidade. É assim que queremos construir cada parceria.</p><div className="quote-person"><b>Nosso compromisso</b><small>Qualidade do início ao fim</small></div></div>
       <div className="quote-card quote-card-two"><Quote className="quote-mark"/><p>Mais do que entregar espaços, buscamos entregar confiança, tranquilidade e valor em cada projeto realizado.</p><div className="quote-person"><b>Nosso propósito</b><small>Construir relações duradouras</small></div></div>
     </div>
@@ -166,7 +166,7 @@ function Lideranca() {
       <div className="team-grid">{pessoas.map((p,i)=><article className="person" key={p[0]}><img src={p[2]} alt="Imagem ilustrativa de profissional"/><b>{p[0]}</b><small>{p[1]}</small></article>)}</div>
     </div>
     <div className="awards"><div className="center-heading"><Selo>Nossos pilares</Selo><h2>Uma base sólida para<br/><em>construir com confiança.</em></h2></div><div className="award-grid">{[['01','Responsabilidade'],['02','Transparência'],['03','Qualidade'],['04','Compromisso']].map(([n,t],i)=><div className={i===0?'award active':'award'} key={n}><span>{n}</span><b>{t}</b><small>Em cada etapa da obra</small></div>)}</div></div>
-    <div className="hand-visual"><span className="watermark">D&M</span><img src={fotos.projeto} alt="Projeto arquitetônico"/><div className="hand-note">Construindo<br/>novos caminhos.</div></div>
+    <div className="hand-visual"><span className="watermark">Eder Faruthe</span><img src={fotos.projeto} alt="Projeto arquitetônico"/><div className="hand-note">Construindo<br/>novos caminhos.</div></div>
   </div></section>;
 }
 
@@ -174,8 +174,8 @@ function Contato() {
   const [enviado,setEnviado] = useState(false);
   function enviar(e){e.preventDefault();setEnviado(true);}
   return <section className="contact-cta" id="contato" style={{backgroundImage:`linear-gradient(90deg,rgba(9,17,14,.82),rgba(9,17,14,.48)),url(${fotos.cidade})`}}>
-    <div className="wrap contact-layout"><div className="contact-copy"><Selo claro>Vamos conversar</Selo><h2>Seu próximo projeto<br/><em>começa aqui.</em></h2><p>Conte um pouco sobre o que você precisa. A equipe da D&M está pronta para conversar e entender seu projeto.</p></div>
-      <form className="contact-form" onSubmit={enviar}><div className="form-top"><span>Fale sobre seu projeto</span><span>CONTATO D&M</span></div>
+    <div className="wrap contact-layout"><div className="contact-copy"><Selo claro>Vamos conversar</Selo><h2>Seu próximo projeto<br/><em>começa aqui.</em></h2><p>Conte um pouco sobre o que você precisa. Nossa equipe está pronta para conversar e entender seu projeto.</p></div>
+      <form className="contact-form" onSubmit={enviar}><div className="form-top"><span>Fale sobre seu projeto</span><span>CONTATO</span></div>
         {enviado ? <div className="success"><span><Check/></span><h3>Obrigado pelo contato!</h3><p>Recebemos seus dados nesta demonstração.</p><button type="button" onClick={()=>setEnviado(false)}>Enviar outra mensagem</button></div> : <>
           <div className="form-row"><label>Seu nome<input required placeholder="Nome completo"/></label><label>Seu e-mail<input type="email" required placeholder="voce@email.com"/></label></div>
           <div className="form-row"><label>Telefone<input type="tel" placeholder="(00) 00000-0000"/></label><label>Tipo de projeto<select defaultValue=""><option value="" disabled>Selecione</option><option>Construção</option><option>Reforma</option><option>Projeto e planejamento</option><option>Outro assunto</option></select></label></div>
@@ -195,7 +195,7 @@ function Noticias() {
     ['Construção e desenvolvimento','Mercado','Soluções para espaços cada vez melhores.',fotos.noticia4],
     ['Acompanhamento de obras','Gestão','Transparência e comunicação durante a execução.',fotos.noticia5]
   ];
-  return <section className="journal section" id="noticias"><div className="wrap"><div className="section-heading"><div><Selo>Conteúdos D&M</Selo><h2>Novidades e<br/><em>informações.</em></h2></div><Botao>Fale com a D&M</Botao></div>
+  return <section className="journal section" id="noticias"><div className="wrap"><div className="section-heading"><div><Selo>Conteúdos</Selo><h2>Novidades e<br/><em>informações.</em></h2></div><Botao>Fale com a gente</Botao></div>
     <div className="journal-grid"><article className="lead-post"><img src={posts[0][3]} alt="Projeto de construção"/><div><span>{posts[0][1]}</span><h3>{posts[0][0]}</h3><p>{posts[0][2]}</p><a href="#contato">Saiba mais <ArrowUpRight size={14}/></a></div></article>
       <div className="post-list">{posts.slice(1).map(p=><article className="post" key={p[0]}><img src={p[3]} alt="Imagem de construção"/><div><span>{p[1]}</span><h3>{p[0]}</h3><small>{p[2]}</small></div><ChevronRight size={17}/></article>)}</div>
     </div>
@@ -204,14 +204,14 @@ function Noticias() {
 
 function Rodape() {
   return <footer className="footer"><div className="footer-main wrap">
-    <div className="footer-brand"><a href="#inicio" className="logo-dem footer-logo"><img src="/dem-logo.jpg" alt=""/><span>D&M<small>CONSTRUTORA</small></span></a><p>Construindo com responsabilidade.<br/>Entregando confiança.</p><div className="socials">
+    <div className="footer-brand"><a href="#inicio" className="logo-dem footer-logo"><img src="/dem-logo.jpg" alt=""/><span>EDER FARUTHE<small>CONSTRUTORA</small></span></a><p>Construindo com responsabilidade.<br/>Entregando confiança.</p><div className="socials">
       <a href="https://www.instagram.com/dem_construtora/" target="_blank" rel="noreferrer" aria-label="Instagram da DEM"><Instagram/></a>
       <a href="#contato" aria-label="WhatsApp - link a adicionar" title="Link do WhatsApp será adicionado"><MessageCircle/></a>
       <a href="#contato" aria-label="Facebook - link a adicionar" title="Link do Facebook será adicionado"><Facebook/></a>
     </div></div>
     <div className="footer-col"><b>Navegação</b><a href="#empresa">A empresa</a><a href="#servicos">Serviços</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></div>
     <div className="footer-col"><b>Fale conosco</b><a href="#contato">Solicite um atendimento</a><a href="https://www.instagram.com/dem_construtora/" target="_blank" rel="noreferrer">Instagram oficial</a><span>Atendimento mediante agendamento</span></div>
-  </div><div className="footer-bottom wrap"><span>© {new Date().getFullYear()} D&M Construtora. Todos os direitos reservados.</span><div><a href="#inicio">Voltar ao topo ↑</a></div></div></footer>;
+  </div><div className="footer-bottom wrap"><span>© {new Date().getFullYear()} Eder Faruthe Construtora. Todos os direitos reservados.</span><div><a href="#inicio">Voltar ao topo ↑</a></div></div></footer>;
 }
 
 function App() {
