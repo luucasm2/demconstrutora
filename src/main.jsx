@@ -92,10 +92,10 @@ function FaixaEspecialidades() {
 function Empresa() {
   return <section className="intro section" id="empresa">
     <div className="intro-grid wrap">
-      <div className="intro-photo"><img src={fotos.casa} alt="Projeto residencial contemporâneo"/><span className="photo-tag">EDER FARUTHE · COMPROMISSO EM CADA DETALHE</span></div>
+      <div className="intro-photo"><img src={fotos.casa} alt="Projeto residencial contemporâneo"/><span className="photo-tag">Nexus Construtora · COMPROMISSO EM CADA DETALHE</span></div>
       <div className="intro-copy"><Selo>Quem somos</Selo><h2>Estrutura, confiança<br/>e qualidade para<br/><em>construir grandes histórias.</em></h2>
         <p>Nossa Construtora trabalha para transformar projetos em realidade, unindo planejamento, responsabilidade técnica e atenção aos detalhes em cada fase da obra.</p>
-        <div className="signature"><span>D</span><div><b>Eder Faruthe Construtora</b><small>Compromisso que se constrói</small></div></div>
+        <div className="signature"><span>D</span><div><b>Nexus Construtora</b><small>Compromisso que se constrói</small></div></div>
         <Botao>Saiba mais</Botao>
       </div>
       <div className="intro-small"><img src={fotos.projeto} alt="Detalhe de projeto arquitetônico"/><span>Projetos com propósito</span></div>
@@ -129,7 +129,7 @@ function Servicos() {
 function ProjetoDestaque() {
   return <section className="feature-banner" id="projetos" style={{backgroundImage:`linear-gradient(90deg,rgba(6,12,9,.12),rgba(6,12,9,.58)),url(${fotos.destaque})`}}>
     <div className="feature-text"><Selo claro>Projetos em destaque</Selo><h2>Espaços que<br/><em>inspiram o futuro.</em></h2><Botao claro>Ver projetos</Botao></div>
-    <div className="feature-caption">Eder Faruthe <span>—</span> QUALIDADE EM CADA OBRA</div>
+     <div className="feature-caption">Nexus Construtora<span>—</span> QUALIDADE EM CADA OBRA</div>
   </section>;
 }
 
@@ -147,7 +147,7 @@ function Diferenciais() {
 
 function Depoimentos() {
   return <section className="testimonials" style={{backgroundImage:`linear-gradient(90deg,rgba(9,17,13,.82),rgba(9,17,13,.40)),url(${fotos.cidade})`}}>
-    <div className="wrap testimonial-inner"><div className="testimonial-title"><Selo claro>Relacionamentos que constroem</Selo><h2>Parcerias fortes.<br/><em>Resultados sólidos.</em></h2><div className="rating"><strong>Eder Faruthe</strong><span>COMPROMISSO<small>Presença em cada etapa</small></span></div></div>
+    <div className="wrap testimonial-inner"><div className="testimonial-title"><Selo claro>Relacionamentos que constroem</Selo><h2>Parcerias fortes.<br/><em>Resultados sólidos.</em></h2><div className="rating"><strong>Nexus Construtora</strong><span>COMPROMISSO<small>Presença em cada etapa</small></span></div></div>
       <div className="quote-card"><Quote className="quote-mark"/><p>Uma obra bem conduzida começa com planejamento, diálogo e responsabilidade. É assim que queremos construir cada parceria.</p><div className="quote-person"><b>Nosso compromisso</b><small>Qualidade do início ao fim</small></div></div>
       <div className="quote-card quote-card-two"><Quote className="quote-mark"/><p>Mais do que entregar espaços, buscamos entregar confiança, tranquilidade e valor em cada projeto realizado.</p><div className="quote-person"><b>Nosso propósito</b><small>Construir relações duradouras</small></div></div>
     </div>
@@ -166,7 +166,7 @@ function Lideranca() {
       <div className="team-grid">{pessoas.map((p,i)=><article className="person" key={p[0]}><img src={p[2]} alt="Imagem ilustrativa de profissional"/><b>{p[0]}</b><small>{p[1]}</small></article>)}</div>
     </div>
     <div className="awards"><div className="center-heading"><Selo>Nossos pilares</Selo><h2>Uma base sólida para<br/><em>construir com confiança.</em></h2></div><div className="award-grid">{[['01','Responsabilidade'],['02','Transparência'],['03','Qualidade'],['04','Compromisso']].map(([n,t],i)=><div className={i===0?'award active':'award'} key={n}><span>{n}</span><b>{t}</b><small>Em cada etapa da obra</small></div>)}</div></div>
-    <div className="hand-visual"><span className="watermark">Eder Faruthe</span><img src={fotos.projeto} alt="Projeto arquitetônico"/><div className="hand-note">Construindo<br/>novos caminhos.</div></div>
+    <div className="hand-visual"><span className="watermark">Nexus Construtora</span><img src={fotos.projeto} alt="Projeto arquitetônico"/><div className="hand-note">Construindo<br/>novos caminhos.</div></div>
   </div></section>;
 }
 
