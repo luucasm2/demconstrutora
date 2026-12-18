@@ -204,7 +204,7 @@ function Noticias() {
 
 function Rodape() {
   return <footer className="footer"><div className="footer-main wrap">
-    <div className="footer-brand"><a href="#inicio" className="logo-dem footer-logo"><img src="/dem-logo.jpg" alt=""/><span>EDER FARUTHE<small>CONSTRUTORA</small></span></a><p>Construindo com responsabilidade.<br/>Entregando confiança.</p><div className="socials">
+    <div className="footer-brand"><a href="#inicio" className="logo-dem footer-logo"><img src="/dem-logo.jpg" alt=""/><span>Nexus Construtora<small></small></span></a><p>Construindo com responsabilidade.<br/>Entregando confiança.</p><div className="socials">
       <a href="https://www.instagram.com/dem_construtora/" target="_blank" rel="noreferrer" aria-label="Instagram da DEM"><Instagram/></a>
       <a href="#contato" aria-label="WhatsApp - link a adicionar" title="Link do WhatsApp será adicionado"><MessageCircle/></a>
       <a href="#contato" aria-label="Facebook - link a adicionar" title="Link do Facebook será adicionado"><Facebook/></a>
